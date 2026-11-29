@@ -57,6 +57,10 @@ Internal tools I designed and built for the company's team, connected to Streaml
 - 🗓️ **Meeting app**: agendas, notes and action items
 - 🧩 **Chrome extension**: fills new-property details from an onboarding PDF, with review before saving
 - 📬 **Automated Microsoft Teams reports**
+- 🛠️ **Maintenance-ticket workflow (n8n)**: each new ticket alerts the maintenance manager on Telegram and by email, and feeds a dashboard of pending items with reminders
+
+**Earlier, in hostel accounting (Sydney):**
+- 💳 **Automatic payment scheduler** built on the Cloudbeds API with Google Apps Script
 
 Also: [Smart Clock](https://github.com/PSFIN/smart-clock-releases) time tracking app and a [bank statement PDF → CSV converter](https://github.com/PSFIN/pdf-to-csv).
 
