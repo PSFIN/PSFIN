@@ -48,13 +48,13 @@
 ## ⭐ What Clients Say
 <sub>Verbatim from my Upwork reviews · client names withheld</sub>
 
-> **"Shinod has been an outstanding addition to our team. He managed our bookkeeping and reconciliations with great accuracy and attention to detail. Beyond the core responsibilities, he also took initiative to explore automation solutions that improved our processes and saved us time. His communication was clear, proactive, and professional, and he was always reliable during our working hours. We truly valued his contributions and would be happy to work with him again."**
+> **"Shinod has been an outstanding addition to our team. He managed our bookkeeping and reconciliations with great accuracy and attention to detail. Beyond the core responsibilities, he also took initiative to explore automation solutions that improved our processes and saved us time. His communication was clear, proactive, and professional, and he was always reliable during our working hours. We truly valued his contributions and would be happy to work with him again."**<br/>
 > ⭐⭐⭐⭐⭐ Bookkeeper for account reconciliation · Sep 2024 – Sep 2025
 
-> **"Shinod understood the task on hand well, and the work was completed fast and accurately. He is very experienced in bookkeeping and accounting, and also very cooperative. He answered all the questions in a timely manner. Shinod's communication skills are very good, and we enjoyed working with him."**
+> **"Shinod understood the task on hand well, and the work was completed fast and accurately. He is very experienced in bookkeeping and accounting, and also very cooperative. He answered all the questions in a timely manner. Shinod's communication skills are very good, and we enjoyed working with him."**<br/>
 > ⭐⭐⭐⭐⭐ Bookkeeping and preparation of management accounts · Mar 2024
 
-> **"Shinod delivered exactly what I needed, and I later requested a few small changes. Despite the tight deadline, he delivered everything over the weekend, which I really appreciate. I’m very grateful for his work and would happily recommend him to anyone!"**
+> **"Shinod delivered exactly what I needed, and I later requested a few small changes. Despite the tight deadline, he delivered everything over the weekend, which I really appreciate. I’m very grateful for his work and would happily recommend him to anyone!"**<br/>
 > ⭐⭐⭐⭐⭐ Google Sheets expert, 24-hour deadline · Oct 2026
 
 <table>
