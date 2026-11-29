@@ -45,6 +45,31 @@
 
 <p align="center"><a href="https://psfin.github.io/portfolio/">See all samples in my portfolio →</a></p>
 
+## ⭐ What Clients Say
+<sub>Verbatim from my Upwork reviews · client names withheld</sub>
+
+> **"Shinod has been an outstanding addition to our team. He managed our bookkeeping and reconciliations with great accuracy and attention to detail. Beyond the core responsibilities, he also took initiative to explore automation solutions that improved our processes and saved us time. His communication was clear, proactive, and professional, and he was always reliable during our working hours. We truly valued his contributions and would be happy to work with him again."**
+> ⭐⭐⭐⭐⭐ Bookkeeper for account reconciliation · Sep 2024 – Sep 2025
+
+> **"Shinod understood the task on hand well, and the work was completed fast and accurately. He is very experienced in bookkeeping and accounting, and also very cooperative. He answered all the questions in a timely manner. Shinod's communication skills are very good, and we enjoyed working with him."**
+> ⭐⭐⭐⭐⭐ Bookkeeping and preparation of management accounts · Mar 2024
+
+> **"Shinod delivered exactly what I needed, and I later requested a few small changes. Despite the tight deadline, he delivered everything over the weekend, which I really appreciate. I’m very grateful for his work and would happily recommend him to anyone!"**
+> ⭐⭐⭐⭐⭐ Google Sheets expert, 24-hour deadline · Oct 2026
+
+<table>
+  <tr>
+    <td width="50%">⭐⭐⭐⭐⭐<br/><i>"Shinod is very professional and helpful. Highly recommended."</i><br/><sub>QuickBooks Help · Sep 2024</sub></td>
+    <td width="50%">⭐⭐⭐⭐⭐<br/><i>"The job was done accurately and fast."</i><br/><sub>Management accounts & financial statements · 2024</sub></td>
+  </tr>
+  <tr>
+    <td>⭐⭐⭐⭐⭐<br/><i>"Shinod works hard and did a good job. Work completed successfully!"</i><br/><sub>Administrative Team – Bookkeeping · 2024</sub></td>
+    <td>⭐⭐⭐⭐⭐<br/><i>"Professional, detail-oriented, meet deadlines, result oriented"</i><br/><sub>Credit repair project · Jan 2026</sub></td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://www.upwork.com/freelancers/shinodvengaloor">Read all reviews on Upwork →</a></p>
+
 ## 🛠️ What I Build as a Data & Systems Developer
 Internal tools I designed and built for the company's team, connected to Streamline (property management), Desk365, Jotform and Microsoft 365 (private, so no public links):
 
