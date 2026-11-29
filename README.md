@@ -1,7 +1,8 @@
 ## Hey, I'm [Shinod!](https://psfin.github.io/portfolio/) 👋
 
-- 📒 Bookkeeper and accounting-automation builder from Kerala, India
-- 🔭 Currently building bookkeeping automations with **Google Apps Script, Python and n8n**
+- 💼 **Data & Systems Developer** at a US vacation-rental property management company: I build the dashboards, apps and automations the team runs on
+- 📒 **Bookkeeper & accountant** for small businesses: QuickBooks Online, Xero, reconciliations and CPA-ready reports
+- 🔭 Currently building with **Python, JavaScript, Google Apps Script, n8n and Microsoft 365**
 - 💬 Ask me about QuickBooks Online, Xero, bank reconciliations, Excel models and Sheets automation
 - ⭐ **Top Rated on Upwork · 100% Job Success · 2,600+ hours**
 - 📫 How to reach me: [Upwork](https://www.upwork.com/freelancers/shinodvengaloor)
@@ -44,8 +45,8 @@
 
 <p align="center"><a href="https://psfin.github.io/portfolio/">See all samples in my portfolio →</a></p>
 
-## 🛠️ Tools I've Built at Work
-Internal tools for a US vacation-rental property management company (private, so no public links):
+## 🛠️ What I Build as a Data & Systems Developer
+Internal tools I designed and built for the company's team, connected to Streamline (property management), Desk365, Jotform and Microsoft 365 (private, so no public links):
 
 - ⏱️ **Team time-tracking desktop app** (Windows & Mac): clock-in, activity, productivity, PTO requests and who's online
 - 🎫 **Support-ticket dashboard**: ticket volume, status breakdown and response times
